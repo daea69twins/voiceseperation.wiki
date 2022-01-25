@@ -14,4 +14,5 @@ Daniel Payan - EE <br>
 
 Meeting Minutes: 
 *    [[January 25th|1 25]]
+*    [[January 27th|1 27]]
 

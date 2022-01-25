@@ -1,10 +1,10 @@
 **Welcome to the voiceseperation wiki!**
 
-Meet the team:
-Alex Brown - CSE
-Alex Farfan - EE
-Evie Holyoake - CSE
-Daniel Payan - EE
+Meet the team: <br>
+Alex Brown - CSE <br>
+Alex Farfan - EE <br>
+Evie Holyoake - CSE <br>
+Daniel Payan - EE <br>
 
 
 

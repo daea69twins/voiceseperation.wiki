@@ -2,7 +2,7 @@
 <br>
 
 Meet the team: <br>
-Cool Alex Brown - CSE <br>
+Alex Brown - CSE <br>
 Alex Farfan - EE <br>
 Evie Holyoake - CSE <br>
 Daniel Payan - EE <br>

@@ -10,7 +10,6 @@ Daniel Payan - EE <br>
 
 [Source Code](https://github.com/daea69twins/voiceseperation)
 
-<br>
 
 [[Bi-Weekly Meetings|Bi Weekly Meetings]]
 

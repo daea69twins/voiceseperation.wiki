@@ -9,7 +9,7 @@ brown:
 * 2/26, 4-5
 * 2/28, 6:30-8
 * 3/1, 1:50-2:50
-* 3/2, 9-12:30 working on asteroid library setup and cuda setup
+* 3/2, 9-12:30 working on asteroid library setup and cuda setup; 2:30-4:30 research into dataset metadata and custom training for convtasnet model
 
 holyoake:
 * 2/8, 12-30-4:30

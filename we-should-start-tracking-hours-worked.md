@@ -20,3 +20,6 @@ holyoake:
 * 2/16, 4-7
 * ...
 * 3/3, 3-5 working on picking open source resources for our wrapper; organizing plan for rest of semester
+
+
+Farfan: 

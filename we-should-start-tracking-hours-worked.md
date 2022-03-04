@@ -11,6 +11,7 @@ brown:
 * 3/1, 1:50-2:50
 * 3/2, 9-12:30 working on asteroid library setup and cuda setup; 2:30-4:30 research into dataset metadata and custom training for convtasnet model
 * 3/3, 3-5 working on picking open source resources for our wrapper; organizing plan for rest of semester
+* 3/4, 2:30-4:30
 
 holyoake:
 * 2/8, 12-30-4:30
@@ -20,9 +21,11 @@ holyoake:
 * 2/16, 4-7
 * ...
 * 3/3, 3-5 working on picking open source resources for our wrapper; organizing plan for rest of semester
+* 3/4, 2:30-4:30
 
 
 Farfan: 
-
+* 🦗
 
 Daniel: 
+* 🦗

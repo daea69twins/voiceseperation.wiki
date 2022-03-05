@@ -1,4 +1,4 @@
-brown: 
+Alex Brown: 
 * 2/8, 12-4
 * 2/10, 930-11, 1230-5
 * 2/14, 6:30-8
@@ -13,7 +13,7 @@ brown:
 * 3/3, 3-5 working on picking open source resources for our wrapper; organizing plan for rest of semester
 * 3/4, 2:30-4:30
 
-holyoake:
+Evie Holyoake:
 * 2/8, 12-30-4:30
 * 2/10, 2-5
 * 2/14, 6:30-8
@@ -31,8 +31,8 @@ holyoake:
 * 3/5, 11:30-12:30 working on updating the wiki
 
 
-Farfan: 
+Alex Farfan: 
 * 🦗
 
-Daniel: 
+Daniel Payan: 
 * 🦗

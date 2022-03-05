@@ -13,7 +13,10 @@ Daniel Payan - EE <br>
 
 [[Bi-Weekly Meetings|Bi Weekly Meetings]]
 
+[[Time Log|Time Log]]
+
 <br>
+
 
 Meeting Minutes: 
 *    [[January 25th|1 25]]

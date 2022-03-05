@@ -2,3 +2,9 @@
 * Move the Gantt Chart to the top of the report
 * Indicate which sprint of the Gantt Chart we are on and which tasks have been completed
 * Work towards having deliverables to show
+
+### [3-1](https://github.com/daea69twins/voiceseperation/blob/main/Bi-Weekly%20Reports/Mid-Semester_Presentation.pdf)
+* Make sure that each member is using the git repo to keep track of git statistics
+* Ensure that each member is contributing equally
+* Have more impactful demos of our progress
+

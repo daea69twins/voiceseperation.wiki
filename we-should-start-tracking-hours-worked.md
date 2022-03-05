@@ -19,9 +19,16 @@ holyoake:
 * 2/14, 6:30-8
 * 2/15, 11-4:10
 * 2/16, 4-7
-* ...
+* 2/17, 3-5
+* 2/21, 6:30-8
+* 2/22, 2-4:00
+* 2/24, 3-5
+* 2/28, 6-8
+* 3/1, 2-4
+* 3/2, 2:30-4:30
 * 3/3, 3-5 working on picking open source resources for our wrapper; organizing plan for rest of semester
 * 3/4, 2:30-4:30
+* 3/5, 11:30-12:30 working on updating the wiki
 
 
 Farfan: 

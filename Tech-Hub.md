@@ -1,12 +1,12 @@
-Asteroid Toolkit
+[[Asteroid Toolkit|Asteroid Toolkit]]
 
-Data Preparation
+[[Data Preparation|Data Preparation]]
 
-Filters
+[[Filters|Filters]]
 
-GMM
+[[GMM|GMM]]
 
-Mask Generation
+[[Mask Generation|Mask Generation]]
 
-STFT
+[[STFT|]]
 

@@ -1,5 +1,4 @@
-**Welcome to the voiceseperation wiki!**
-<br>
+### Welcome to the voiceseperation wiki!
 
 Meet the team: <br>
 Alex Brown - CSE <br>

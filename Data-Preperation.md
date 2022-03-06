@@ -14,3 +14,6 @@
 
 #### Turn clip arrays into training data
 * [Jupyter Notebook](https://github.com/daea69twins/voiceseperation/blob/main/ML_data_preparation/clip_arrays_to_training_data.ipynb)
+
+
+### Custom Dataset for Torch models

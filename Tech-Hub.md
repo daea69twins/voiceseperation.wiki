@@ -4,8 +4,6 @@
 
 [[Filters|Filters]]
 
-[[GMM|GMM]]
-
 [[Mask Generation|Mask Generation]]
 
 [[STFT|]]

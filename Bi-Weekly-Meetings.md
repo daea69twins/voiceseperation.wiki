@@ -8,3 +8,6 @@
 * Ensure that each member is contributing equally
 * Have more impactful demos of our progress
 
+### [3-3](https://github.com/daea69twins/voiceseperation/blob/main/Bi-Weekly%20Reports/Development%20Plan%20-%20daea.pdf)
+* Development plan to change expectations and lay out what our team will be doing for the second half of the semeseter
+

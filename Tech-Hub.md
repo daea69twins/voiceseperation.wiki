@@ -6,5 +6,7 @@
 
 [[Mask Generation|Mask Generation]]
 
+[[MFCC|MFCC]]
+
 [[STFT|]]
 

@@ -29,6 +29,7 @@ Evie Holyoake:
 * 3/3, 3-5 working on picking open source resources for our wrapper; organizing plan for rest of semester
 * 3/4, 2:30-4:30
 * 3/5, 11:30-12:30 working on updating the wiki
+* 3/6, 3-4 updating the wiki
 
 
 Alex Farfan: 

@@ -11,7 +11,9 @@ Alex Brown:
 * 3/1, 1:50-2:50
 * 3/2, 9-12:30 working on asteroid library setup and cuda setup; 2:30-4:30 research into dataset metadata and custom training for convtasnet model
 * 3/3, 3-5 working on picking open source resources for our wrapper; organizing plan for rest of semester
-* 3/4, 2:30-4:30
+* 3/4, 2:30-4:30 met with Evie to work on initial wrapper implementation
+* 3/7, 12:30-2:30 worked on inherited dataset class based on asteroid implementation
+* 3/7, 6:30-
 
 Evie Holyoake:
 * 2/8, 12-30-4:30

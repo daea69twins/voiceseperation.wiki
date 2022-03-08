@@ -13,7 +13,8 @@ Alex Brown:
 * 3/3, 3-5 working on picking open source resources for our wrapper; organizing plan for rest of semester
 * 3/4, 2:30-4:30 met with Evie to work on initial wrapper implementation
 * 3/7, 12:30-2:30 worked on inherited dataset class based on asteroid implementation
-* 3/7, 6:30-
+* 3/7, 6:30-9:30 struggling with dimensional errors to make the dataset class work with the PyTorch training
+* 3/8, 2:00-
 
 Evie Holyoake:
 * 2/8, 12-30-4:30

@@ -10,5 +10,7 @@
 
 [[MFCC|MFCC]]
 
-[[STFT|]]
+[[STFT|STFT]]
+
+[[Wrapper|Wrapper]]
 

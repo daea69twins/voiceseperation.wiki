@@ -33,6 +33,8 @@ Evie Holyoake:
 * 3/4, 2:30-4:30
 * 3/5, 11:30-12:30 working on updating the wiki
 * 3/6, 3-4 updating the wiki
+* 3/7, 6:30-8
+* 3/8, 2-4
 
 
 Alex Farfan: 

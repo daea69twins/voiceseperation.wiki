@@ -36,6 +36,7 @@ Evie Holyoake:
 * 3/6, 3-4 updating the wiki
 * 3/7, 6:30-8
 * 3/8, 2-4
+* 3/10 3-5
 
 
 Alex Farfan: 

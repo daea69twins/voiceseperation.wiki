@@ -10,6 +10,8 @@
 
 [[MFCC|MFCC]]
 
+[[Noise Reduction (Library)|Noise Reduction]]
+
 [[STFT|STFT]]
 
 [[Wrapper|Wrapper]]

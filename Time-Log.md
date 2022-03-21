@@ -37,6 +37,7 @@ Evie Holyoake:
 * 3/7, 6:30-8
 * 3/8, 2-4
 * 3/10 3-5
+* 3/21 10:30-11:20 creating demos for NR and Wrapper
 
 
 Alex Farfan: 

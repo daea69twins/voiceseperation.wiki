@@ -10,7 +10,8 @@
 ### Jupyter Notebook
 * version 6.4.6
 ### Audio File
-* 
+* Download the audio file from [here](https://github.com/daea69twins/voiceseperation/blob/main/Wrapper/PlaneWspeech.wav)
+* Put it in the directory you'd like the result to be exported to
 ## Running the Code
 * Make sure to change the directory and file name variables in the first block for your specific system
 * Run the three blocks in order, and after the last one is finished loading an audio file will be outputted to the directory you listed with the prefix nr_

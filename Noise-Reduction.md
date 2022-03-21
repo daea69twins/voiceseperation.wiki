@@ -1,4 +1,4 @@
-[Jupyter Notebook](https://github.com/daea69twins/voiceseperation/blob/main/Wrapper/Noise%20Reduction.ipynb)
+### [Noise Reduction Source Code](https://github.com/daea69twins/voiceseperation/blob/main/Wrapper/Noise%20Reduction.ipynb)
 
 ## Environment Setup
 ### Libraries

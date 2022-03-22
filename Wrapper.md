@@ -33,4 +33,4 @@
 
 
 
-# Python Executable
+# [Python](https://github.com/daea69twins/voiceseperation/blob/main/Wrapper/mock01_wrapper.py)

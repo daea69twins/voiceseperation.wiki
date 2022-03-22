@@ -37,4 +37,19 @@
 ## Environment Set-Up
 This environment is a continuation of the previous environment so make sure to adhere to the above versions and install all of the previous libraries
 ### Libraries
-* 'conda install -c anaconda pyaudio'
+* pipwin
+* instead of pip for pyaudio, use 'pipwin install pyaudio'
+* audioplayer
+### Directory Changes
+* change file to the name you would like for the audio recording
+* if you want the audio file in the same directory as the python code keep the directory as './'
+### Audio Recording
+* This code will record audio using the microphone that is utilized by the computer running it
+* Make sure a microphone is connected and working
+* This audio should have two people speaking
+## Running the Code
+* Make sure to change the file and filepath directories
+* From the command line in the directory with the python program enter the command 'python mock01_wrapper.py'
+* Once started, the program will record audio for 15 seconds with prompts alerting you when it has started and stopped
+* When the wrapper has finished splitting the audio, each stream will play back one at a time before the program exits
+* This recording along with the two streams produced will be in the directory you provided to listen back to

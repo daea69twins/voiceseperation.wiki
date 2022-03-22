@@ -29,6 +29,7 @@
 * Make sure to change the file and filepath directories
 * Run each cell in order
 * From one audio file, 2 files will be produced in the original directory with an _est1.wav and _est2.wav suffix
+* Audio playback and graphs for each step will be available within the Jupyter Notebook
 
 
 

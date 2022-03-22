@@ -9,7 +9,7 @@
 * soundfile
 * torch
 ### Jupyter Notebook
-* version 6.2.6
+* version 6.4.6
 ### Directory Changes
 * Change filepath to your environment specific path
 * Replace the variable 'file' with the name of the file you would like to split

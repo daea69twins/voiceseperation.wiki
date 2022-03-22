@@ -34,3 +34,7 @@
 
 
 # [Python](https://github.com/daea69twins/voiceseperation/blob/main/Wrapper/mock01_wrapper.py)
+## Environment Set-Up
+This environment is a continuation of the previous environment so make sure to adhere to the above versions and install all of the previous libraries
+### Libraries
+* 'conda install -c anaconda pyaudio'

@@ -16,6 +16,7 @@ Alex Brown:
 * 3/7, 6:30-9:30 struggling with dimensional errors to make the dataset class work with the PyTorch training
 * 3/8, 2:00-4:15 finally got the pytorch trainer to accept my inherited dataset object. still struggling with system resources issues
 * 3/10, 2:45-5:00 check in meeting with sponsor, working to implement the wrapper on the embedded dev board
+* 3/21, 6:30-8:30 working to resolve memory allocation issues; my pc doesn't seem capable of training
 
 Evie Holyoake:
 * 2/8, 12-30-4:30

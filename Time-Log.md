@@ -17,6 +17,8 @@ Alex Brown:
 * 3/8, 2:00-4:15 finally got the pytorch trainer to accept my inherited dataset object. still struggling with system resources issues
 * 3/10, 2:45-5:00 check in meeting with sponsor, working to implement the wrapper on the embedded dev board
 * 3/21, 6:30-8:30 working to resolve memory allocation issues; my pc doesn't seem capable of training
+* 3/22, 10:00-4:00 working to resolve hardware struggles; fixed CUDNN dependency errors and PyTorch now recognizes my NVIDIA 1050Ti GPU; still struggling
+  to get the test trainer to run, citing errors about page file being too small
 
 Evie Holyoake:
 * 2/8, 12-30-4:30

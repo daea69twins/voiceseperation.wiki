@@ -8,8 +8,9 @@
 * pydub
 * soundfile
 * torch
-### Jupyter Notebook
-* version 6.4.6
+### Anaconda
+* Navigator version 2.1.1
+* Jupyter Notebook version 6.4.6
 ### Directory Changes
 * Change filepath to your environment specific path
 * Replace the variable 'file' with the name of the file you would like to split

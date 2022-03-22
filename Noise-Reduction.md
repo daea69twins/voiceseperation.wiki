@@ -2,10 +2,11 @@
 
 ## Environment Setup
 ### Libraries
+For all of the libraries listed, use the command 'pip install [libraryname]'
 * noisereduce
 * librosa
-* IPython.display
-* matplotlib.pyplot
+* ipython
+* matplotlib
 * soundfile
 ### Jupyter Notebook
 * version 6.4.6

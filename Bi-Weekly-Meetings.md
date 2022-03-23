@@ -9,5 +9,9 @@
 * Have more impactful demos of our progress
 
 ### [3-3](https://github.com/daea69twins/voiceseperation/blob/main/Bi-Weekly%20Reports/Development%20Plan%20-%20daea.pdf)
-* Development plan to change expectations and lay out what our team will be doing for the second half of the semeseter
+* Development plan to change expectations and lay out what our team will be doing for the second half of the semester
+
+### [3-22](https://github.com/daea69twins/voiceseperation/blob/main/Bi-Weekly%20Reports/Bi-weekly%20Report%203-22.pdf)
+* Revisited the fact that this is a research based project and we were on the right track
+* To circumvent hardware limitations look for online options or any resources the university may have
 

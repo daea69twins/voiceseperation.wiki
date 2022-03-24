@@ -42,6 +42,7 @@ Evie Holyoake:
 * 3/10 3-5
 * 3/21 10:30-11:20 creating demos for NR and Wrapper, 6:30-8
 * 3/22 12-1:30 finalizing demo for NR and Wrapper, 2-4
+* 3/24 3-5
 
 
 Alex Farfan: 

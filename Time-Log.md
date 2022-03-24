@@ -19,6 +19,8 @@ Alex Brown:
 * 3/21, 6:30-8:30 working to resolve memory allocation issues; my pc doesn't seem capable of training
 * 3/22, 10:00-4:00 working to resolve hardware struggles; fixed CUDNN dependency errors and PyTorch now recognizes my NVIDIA 1050Ti GPU; still struggling
   to get the test trainer to run, citing errors about page file being too small
+* 3/24, 2:30-5:00 working to resolve CUDNN errors; perhaps my PC just can't handle the data; starting porting code to Google Colab to see if we can 
+  train there
 
 Evie Holyoake:
 * 2/8, 12-30-4:30

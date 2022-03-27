@@ -21,6 +21,8 @@ Alex Brown:
   to get the test trainer to run, citing errors about page file being too small
 * 3/24, 2:30-5:00 working to resolve CUDNN errors; perhaps my PC just can't handle the data; starting porting code to Google Colab to see if we can 
   train there
+* 3/26, 1:00-3:00 investigating the way to create our data preparation suite; should we have full random access to source clips?? seems too much overhead
+* 3/27, 1:00-
 
 Evie Holyoake:
 * 2/8, 12-30-4:30

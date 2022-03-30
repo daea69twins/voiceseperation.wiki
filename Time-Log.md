@@ -51,6 +51,9 @@ Evie Holyoake:
 * 3/21 10:30-11:20 creating demos for NR and Wrapper, 6:30-8
 * 3/22 12-1:30 finalizing demo for NR and Wrapper, 2-4
 * 3/24 3-5
+* 3/28 6:30-8
+* 3/29 10:30-12:30 working on getting then noise pool created from vox2 m4a database due to hardware failure deleting the vox1 wav dataset
+* 3/30 1-5:30 completed the noise pool, working on google colab integration and processing the noise pool into a training dataset
 
 
 Alex Farfan: 

@@ -26,7 +26,7 @@ Alex Brown:
 * 3/28, 6:30-8:30 meeting with team, worked with Evie to start combing preparing the new dataset; this one has wayyy more characters to use as noise
 * 3/29, 1:00-4:00 working on the script to take a large amount of character (clean) clips, and the noisepool Evie is building, and create a tailored, 
   randomized dataset with a metadata .csv file map that will work with the overloaded DataLoader class i wrote previously
-* 3/29, 11:00-12:00am, finished the script mentioned above
+* 3/30, 11:00-12:00am, finished the script mentioned above
 
 Evie Holyoake:
 * 2/8, 12-30-4:30

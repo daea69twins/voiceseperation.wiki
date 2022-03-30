@@ -22,7 +22,11 @@ Alex Brown:
 * 3/24, 2:30-5:00 working to resolve CUDNN errors; perhaps my PC just can't handle the data; starting porting code to Google Colab to see if we can 
   train there
 * 3/26, 1:00-3:00 investigating the way to create our data preparation suite; should we have full random access to source clips?? seems too much overhead
-* 3/27, 1:00-
+* 3/27, 1:00-5:00 working on data preparation suite; "shattering" our largest character data files so that we have thousands of training clips
+* 3/28, 6:30-8:30 meeting with team, worked with Evie to start combing preparing the new dataset; this one has wayyy more characters to use as noise
+* 3/29, 1:00-4:00 working on the script to take a large amount of character (clean) clips, and the noisepool Evie is building, and create a tailored, 
+  randomized dataset with a metadata .csv file map that will work with the overloaded DataLoader class i wrote previously
+* 3/29, 11:00-12:00am, finished the script mentioned above
 
 Evie Holyoake:
 * 2/8, 12-30-4:30

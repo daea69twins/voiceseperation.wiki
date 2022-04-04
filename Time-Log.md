@@ -55,6 +55,7 @@ Evie Holyoake:
 * 3/29 10:30-12:30 working on getting then noise pool created from vox2 m4a database due to hardware failure deleting the vox1 wav dataset
 * 3/30 1-5:30 completed the noise pool, working on google colab integration and processing the noise pool into a training dataset
 * 3/31 10:30-12:30, 3-5 ran noise pool through the training data creation script and uploaded it to google drive
+* 4/3 12:00-6:30, training model on google colab with custom data loader, ran into issue where colab restricted GPU use after the first model
 
 
 Alex Farfan: 

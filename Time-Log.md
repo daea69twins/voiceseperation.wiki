@@ -73,11 +73,12 @@ Alex Farfan:
 * 3/7- 6:30 -8
 * 3/8 2:00- 4
 * 3/10 3:00-5
-* 3/21 6:30-8
-* 3/22 2:00-4
-* 3/24 3:00-5
-* 3/28 6:30-8
-* 3/30 3:30-5:30
+* 3/21 6:30-8 Was able to run code on google coral board to record audio and store as .wav file
+* 3/22 2:00-4 Interfaced with google coral board to try and get all necessary libraries installed
+* 3/24 3:00-5 Continued to interface with google coral board to try and get necessary libraries installed
+* 3/28 6:30-8 Switched to the raspberry Pi bc of issues with coral board
+* 3/30 3:30-5:30 Continue to try and get a microphone working and recording audio from raspberry pi
+
 
 Daniel Payan: 
 * 2/8 2-4

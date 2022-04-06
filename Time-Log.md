@@ -27,6 +27,14 @@ Alex Brown:
 * 3/29, 1:00-4:00 working on the script to take a large amount of character (clean) clips, and the noisepool Evie is building, and create a tailored, 
   randomized dataset with a metadata .csv file map that will work with the overloaded DataLoader class i wrote previously
 * 3/30, 11:00-12:00am, finished the script mentioned above
+* 4/3, 12:00-6:30, worked with Evie on training a trial model using a free virtual machine through Google Colab; this used our custom dataset and 
+  DataLoader; although we were able to train the model, which is an improvement on our local machine, we ran into resource issues where GColab restricted 
+  GPU use after the first training epoch
+* 4/5, 2:00-4:00, team meeting and weekly check-off with Tessa; discussed test plan and final documentation; discussed upgrading our GColab to a premium 
+  membership to gain access to improved system resources; JR declined to sponsor the upgrade package, paid for ourselves
+* 4/5, 6:45-9:00, met with Evie to work on GColab notebook; with the upgraded system resources we saw extreme improvements in training speed; went from 
+  216 minutes for a single training epoch to 58, which is 3.72x faster; initial voice separation results were mediocre, but for only one epoch we were
+  impressed 
 
 Evie Holyoake:
 * 2/8, 12-30-4:30

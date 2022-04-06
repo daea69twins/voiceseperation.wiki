@@ -64,6 +64,8 @@ Evie Holyoake:
 * 3/30 1-5:30 completed the noise pool, working on google colab integration and processing the noise pool into a training dataset
 * 3/31 10:30-12:30, 3-5 ran noise pool through the training data creation script and uploaded it to google drive
 * 4/3 12:00-6:30, training model on google colab with custom data loader, ran into issue where colab restricted GPU use after the first model
+* 4/4 6:30-7 Bi-weekly report
+* 4/5 2-4, 6:45-9 working on the final documentation first draft, training the custom model in google colab
 
 
 Alex Farfan: 

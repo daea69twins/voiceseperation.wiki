@@ -35,6 +35,12 @@ Alex Brown:
 * 4/5, 6:45-9:00, met with Evie to work on GColab notebook; with the upgraded system resources we saw extreme improvements in training speed; went from 
   216 minutes for a single training epoch to 58, which is 3.72x faster; initial voice separation results were mediocre, but for only one epoch we were
   impressed 
+* 4/6, 1:30-2:20, worked on debugging opening an Asteroid checkpoint from file
+* 4/6, 9:30-10:30, worked with Evie to load our trial model from checkpoint and continue training from 20 to 40 epochs
+* 4/7, 2:00-5:00, worked as a team to write and prepare our draft for the final documentation paper
+* 4/7, 9:30-10:30, worked with Evie to load our trial model from checkpoint and continue training from 40 to 50 epochs
+* 4/8, 10:00-11:30, recorded 1.5 hours of me speaking so we can create an audio profile for me
+* 4/9, 11:00-1:00, worked with Evie to prepare my audio profile and try to tweak the ConvTasNet training configurations
 
 Evie Holyoake:
 * 2/8, 12-30-4:30

@@ -15,3 +15,7 @@
 * Revisited the fact that this is a research based project and we were on the right track
 * To circumvent hardware limitations look for online options or any resources the university may have
 
+### [4-5](https://github.com/daea69twins/voiceseperation/blob/141dff359f990bb4cda790eee1d585a3a75e602a/Bi-Weekly%20Reports/Bi-weekly%20Report%204-5.pdf)
+* Reach out to sponsor regarding funding
+* Get started on deliverables 
+

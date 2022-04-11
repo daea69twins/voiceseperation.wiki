@@ -41,6 +41,9 @@ Alex Brown:
 * 4/7, 9:30-10:30, worked with Evie to load our trial model from checkpoint and continue training from 40 to 50 epochs
 * 4/8, 10:00-11:30, recorded 1.5 hours of me speaking so we can create an audio profile for me
 * 4/9, 11:00-1:00, worked with Evie to prepare my audio profile and try to tweak the ConvTasNet training configurations
+* 4/11, 1:30-2:30, 4:00-5:00, worked to solve why our Colab training is failing suddenly; was able to search through version control to find a working 
+  notebook
+* 4/11, 6:30-8:00, normal meeting, worked with Farfan to start preparing the rPi, worked with Evie to start training the model on my audio
 
 Evie Holyoake:
 * 2/8, 12-30-4:30
